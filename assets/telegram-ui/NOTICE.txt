@@ -1,0 +1,3 @@
+SVG icon paths from the official Telegram Web A client, licensed under GPL-3.0. A viewBox was added to each SVG for resizing.
+Source: https://github.com/Ajaxy/telegram-tt/tree/4566a14adb6287867f21ed6c51449292581c8653/src/assets/font-icons
+License: LICENSE.txt
